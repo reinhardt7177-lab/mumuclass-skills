@@ -45,7 +45,7 @@ curl -fsSL --create-dirs -o ~/.agents/skills/worksheet-maker/SKILL.md \
 
 ## 메이커 키트 (해커톤·앱 제작) — `plugins/mumu-maker-kit`
 
-앱·게임을 직접 만드는 선생님을 위한 꾸러미입니다. 스킬 5종 + 서브에이전트 3종.
+앱·게임을 직접 만드는 선생님을 위한 꾸러미입니다. 스킬 6종 + 서브에이전트 3종.
 
 | 종류 | 이름 | 하는 일 |
 |---|---|---|
@@ -54,6 +54,7 @@ curl -fsSL --create-dirs -o ~/.agents/skills/worksheet-maker/SKILL.md \
 | 스킬 | `ship-check` | 깃허브 → 배포 → 운영 주소에서 최신 버전 확인 → 주소 전달 |
 | 스킬 | `hackathon-kickoff` | 주제 좁히기 → 스택 고르기 → 2시간 안 첫 배포 → 시연·발표 준비 |
 | 스킬 | `edu-content-writer` | 교육용 글·문제: 설계표 → 한 번에 쓰기 → 통째로 다시 읽기, 학습 위계 |
+| 스킬 | `mumu-brand` | 앱 첫 화면에 공통 로딩과 만든이·홈페이지·인스타 버튼 붙이기 (무무클래스 앱이 아니면 이름·로고를 바꿔 사용) |
 | 에이전트 | `design-critic` | 스크린샷 기반 디자인 검수 (파일 수정 안 함) |
 | 에이전트 | `edu-reviewer` | 학습 위계·문맥·정답·초등 언어 검토 (파일 수정 안 함) |
 | 에이전트 | `qa-tester` | 실제로 눌러 보며 버그·회귀 찾기 (파일 수정 안 함) |

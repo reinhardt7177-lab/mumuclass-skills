@@ -13,7 +13,7 @@
     {
       "name": "mumu-maker-kit",
       "source": "./plugins/mumu-maker-kit",
-      "description": "해커톤·앱 제작 꾸러미 — 스킬 5종(상담·검수·배포·킥오프·교육 글쓰기) + 서브에이전트 3종"
+      "description": "해커톤·앱 제작 꾸러미 — 스킬 6종(상담·검수·배포·킥오프·교육 글쓰기·첫 화면 로딩) + 서브에이전트 3종"
     }
   ]
 }
